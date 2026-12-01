@@ -1,0 +1,110 @@
+{
+  "features": [
+    "study_hours",
+    "exam_load",
+    "career_pressure",
+    "sleep_hours",
+    "sleep_quality",
+    "physical_symptoms",
+    "social_support",
+    "living_noise",
+    "leisure_balance"
+  ],
+  "classes": [
+    "Low",
+    "Moderate",
+    "High"
+  ],
+  "n_samples": 2400,
+  "cv_folds": 5,
+  "scaler_mean": [
+    7.007917,
+    2.599583,
+    2.568333,
+    6.584792,
+    2.478333,
+    1.0925,
+    2.554583,
+    1.795833,
+    2.410833
+  ],
+  "scaler_scale": [
+    2.416682,
+    0.963544,
+    0.935591,
+    1.317351,
+    0.933379,
+    0.911835,
+    0.880069,
+    0.697603,
+    0.908964
+  ],
+  "coef": [
+    [
+      -0.739655,
+      -0.664425,
+      -0.479793,
+      0.715356,
+      0.571815,
+      -0.605064,
+      0.39295,
+      -0.366684,
+      0.369015
+    ],
+    [
+      0.050709,
+      0.006139,
+      0.020933,
+      0.062299,
+      -0.009756,
+      0.025897,
+      -0.011612,
+      0.010001,
+      0.026556
+    ],
+    [
+      0.688947,
+      0.658286,
+      0.45886,
+      -0.777655,
+      -0.562059,
+      0.579167,
+      -0.381337,
+      0.356683,
+      -0.39557
+    ]
+  ],
+  "intercept": [
+    -0.595261,
+    1.331482,
+    -0.736221
+  ],
+  "model_comparison": [
+    {
+      "name": "Logistic Regression",
+      "accuracy": 0.8575,
+      "accuracy_std": 0.0165,
+      "macro_f1": 0.8604,
+      "macro_f1_std": 0.0164
+    },
+    {
+      "name": "Random Forest",
+      "accuracy": 0.8421,
+      "accuracy_std": 0.0139,
+      "macro_f1": 0.8455,
+      "macro_f1_std": 0.0137
+    },
+    {
+      "name": "Gradient Boosted Trees",
+      "accuracy": 0.8363,
+      "accuracy_std": 0.0131,
+      "macro_f1": 0.8396,
+      "macro_f1_std": 0.0127
+    }
+  ],
+  "class_distribution": {
+    "Low": 816,
+    "Moderate": 864,
+    "High": 720
+  }
+}
